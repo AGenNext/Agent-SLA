@@ -10,7 +10,7 @@
     "test": "next build"
   },
   "dependencies": {
-    "next": "^16.0.10",
+    "next": "^16.2.11",
     "react": "^19.1.2",
     "react-dom": "^19.1.2"
   },
